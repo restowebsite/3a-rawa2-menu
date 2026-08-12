@@ -203,8 +203,6 @@ body {
 
 /* =========================
    MENU GRID
-
-   KEEP 2 CARDS PER ROW
 ========================= */
 
 .menu-grid {
@@ -231,7 +229,7 @@ body {
 
   overflow: hidden;
 
-  cursor: pointer;
+  cursor: default;
 
   transition:
     transform 0.15s ease,
@@ -244,15 +242,9 @@ body {
     rgba(0, 0, 0, 0.07);
 }
 
-.menu-card:active {
-  transform: scale(0.985);
-}
-
 
 /* =========================
    IMAGE FRAME
-
-   TALLER FRAME
 ========================= */
 
 .card-image-wrap {
@@ -393,7 +385,9 @@ body {
 
 
 /* =========================
-   POPUP BACKGROUND
+   MODAL BACKGROUND
+   (STILL HERE, BUT CARDS
+   NO LONGER OPEN IT)
 ========================= */
 
 .modal-overlay {
@@ -645,11 +639,6 @@ body {
     font-size: 35px;
   }
 
-  /*
-     Still two cards.
-     Image frame remains taller.
-  */
-
   .card-image-wrap {
     height: 300px;
   }
@@ -684,7 +673,7 @@ body {
   }
 
 
-  /* SOCIAL BUTTONS */
+  /* SOCIALS */
 
   .social-buttons {
     top: 18px;
@@ -768,31 +757,32 @@ body {
   }
 
 
-  /* KEEP TWO CARDS SIDE BY SIDE */
+  /* =========================
+     ONE CARD PER ROW
+  ========================= */
 
   .menu-grid {
-    grid-template-columns:
-      repeat(2, 1fr);
+    grid-template-columns: 1fr;
 
-    gap: 12px;
+    gap: 18px;
   }
 
   .menu-card {
-    border-radius: 20px;
+    border-radius: 22px;
   }
 
 
   /* =========================
-     TALLER IMAGE FRAME
+     BIGGER IMAGE
   ========================= */
 
   .card-image-wrap {
     margin:
-      12px 12px 0;
+      14px 14px 0;
 
-    height: 230px;
+    height: 300px;
 
-    border-radius: 16px;
+    border-radius: 18px;
   }
 
   .card-image {
@@ -808,15 +798,15 @@ body {
   /* HEART */
 
   .heart-btn {
-    width: 44px;
-    height: 44px;
+    width: 50px;
+    height: 50px;
 
-    top: 9px;
-    right: 9px;
+    top: 12px;
+    right: 12px;
   }
 
   .heart-btn i {
-    font-size: 21px;
+    font-size: 24px;
   }
 
 
@@ -824,96 +814,25 @@ body {
 
   .card-content {
     padding:
-      18px 16px 22px;
+      20px 20px 25px;
   }
 
   .card-content h3 {
-    font-size: 20px;
+    font-size: 25px;
   }
 
   .description {
-    margin-top: 10px;
-
-    font-size: 15px;
-
-    line-height: 1.4;
-  }
-
-  .price {
-    margin-top: 18px;
-
-    font-size: 20px;
-  }
-
-
-  /* =========================
-     MOBILE POPUP
-  ========================= */
-
-  .item-modal {
-    max-height: 90vh;
-
-    border-radius:
-      32px 32px 0 0;
-  }
-
-  .modal-close {
-    top: 14px;
-    right: 14px;
-
-    width: 52px;
-    height: 52px;
-
-    font-size: 23px;
-  }
-
-
-  /* SHORTER POPUP IMAGE */
-
-  .modal-image-area {
-    height: 34vh;
-
-    min-height: 210px;
-
-    max-height: 285px;
-  }
-
-  .modal-image-area img {
-    object-fit: cover;
-
-    object-position: center 58%;
-  }
-
-
-  /* POPUP TEXT */
-
-  .modal-content {
-    padding:
-      24px 20px 34px;
-  }
-
-  .modal-title-row {
-    gap: 12px;
-
-    align-items: center;
-  }
-
-  .modal-title-row h2 {
-    font-size: 24px;
-
-    line-height: 1.2;
-  }
-
-  .modal-title-row span {
-    font-size: 20px;
-  }
-
-  #modalDescription {
-    margin-top: 22px;
+    margin-top: 11px;
 
     font-size: 17px;
 
     line-height: 1.45;
+  }
+
+  .price {
+    margin-top: 20px;
+
+    font-size: 24px;
   }
 
 
