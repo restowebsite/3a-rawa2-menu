@@ -1,0 +1,932 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #111827;
+}
+
+
+/* =========================
+   TOP COVER
+========================= */
+
+.hero {
+  position: relative;
+  min-height: 390px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.32),
+      rgba(0, 0, 0, 0.38)
+    ),
+    url("../assets/cover.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: flex-end;
+
+  padding: 26px 28px 30px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+
+/* =========================
+   SOCIAL BUTTONS
+========================= */
+
+.social-buttons {
+  position: absolute;
+  top: 24px;
+  left: 28px;
+
+  display: flex;
+  gap: 12px;
+
+  z-index: 2;
+}
+
+.social-btn {
+  width: 58px;
+  height: 58px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  background: rgba(255, 255, 255, 0.18);
+
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-decoration: none;
+
+  font-size: 24px;
+}
+
+
+/* =========================
+   RESTAURANT INFO
+========================= */
+
+.restaurant-info {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  color: white;
+}
+
+.restaurant-logo {
+  width: 112px;
+  height: 112px;
+
+  object-fit: cover;
+
+  border-radius: 22px;
+}
+
+.restaurant-text h1 {
+  font-size: 34px;
+  font-weight: 700;
+
+  margin-bottom: 10px;
+}
+
+.restaurant-text p {
+  font-size: 22px;
+
+  color: rgba(255, 255, 255, 0.92);
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.menu-controls {
+  padding: 34px 30px 26px;
+
+  background: white;
+}
+
+.search-box {
+  height: 86px;
+
+  border: 1px solid #dddddd;
+
+  border-radius: 26px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 28px;
+
+  gap: 18px;
+}
+
+.search-box i {
+  font-size: 26px;
+
+  color: #94a3b8;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+
+  width: 100%;
+
+  font-size: 27px;
+
+  color: #475569;
+
+  background: transparent;
+}
+
+.search-box input::placeholder {
+  color: #8b8b8b;
+}
+
+
+/* =========================
+   MENU SECTION
+========================= */
+
+.menu-section {
+  padding: 0 30px 60px;
+}
+
+.section-title {
+  background: #eeeeee;
+
+  color: #2f2f2f;
+
+  font-size: 36px;
+  font-weight: 700;
+
+  border-radius: 24px;
+
+  padding: 34px 30px;
+
+  margin-bottom: 24px;
+}
+
+
+/* =========================
+   MENU GRID
+
+   KEEP 2 CARDS PER ROW
+========================= */
+
+.menu-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 22px;
+
+  align-items: start;
+}
+
+
+/* =========================
+   MENU CARD
+========================= */
+
+.menu-card {
+  background: #ffffff;
+
+  border: 1px solid #dddddd;
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.menu-card:hover {
+  box-shadow:
+    0 8px 25px
+    rgba(0, 0, 0, 0.07);
+}
+
+.menu-card:active {
+  transform: scale(0.985);
+}
+
+
+/* =========================
+   IMAGE FRAME
+
+   TALLER FRAME
+========================= */
+
+.card-image-wrap {
+  position: relative;
+
+  margin: 22px 22px 0;
+
+  height: 380px;
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  background: #eeeeee;
+}
+
+
+/* FOOD IMAGE */
+
+.card-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center 60%;
+
+  display: block;
+}
+
+
+/* =========================
+   PURPLE PLACEHOLDER
+========================= */
+
+.card-placeholder {
+  width: 100%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d8ccff 0%,
+      #b89aff 45%,
+      #8f61ff 100%
+    );
+}
+
+
+/* =========================
+   HEART BUTTON
+========================= */
+
+.heart-btn {
+  position: absolute;
+
+  top: 14px;
+  right: 14px;
+
+  width: 58px;
+  height: 58px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  z-index: 3;
+
+  box-shadow:
+    0 4px 14px
+    rgba(0, 0, 0, 0.12);
+}
+
+.heart-btn i {
+  font-size: 28px;
+
+  color: #657383;
+}
+
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.card-content {
+  padding: 28px 28px 32px;
+}
+
+.card-content h3 {
+  font-size: 30px;
+
+  line-height: 1.25;
+
+  font-weight: 500;
+
+  color: #111827;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.description {
+  margin-top: 16px;
+
+  font-size: 22px;
+
+  line-height: 1.45;
+
+  color: #667085;
+}
+
+
+/* =========================
+   PRICE
+========================= */
+
+.price {
+  display: block;
+
+  margin-top: 25px;
+
+  color: #8b3dff;
+
+  font-size: 29px;
+
+  font-weight: 700;
+}
+
+
+/* =========================
+   POPUP BACKGROUND
+========================= */
+
+.modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    rgba(15, 23, 42, 0.55);
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: opacity 0.25s ease;
+
+  z-index: 999;
+}
+
+.modal-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+/* =========================
+   POPUP
+========================= */
+
+.item-modal {
+  width: 100%;
+
+  max-height: 92vh;
+
+  background: white;
+
+  border-radius:
+    45px 45px 0 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  position: relative;
+
+  transform: translateY(100%);
+
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.show .item-modal {
+  transform: translateY(0);
+}
+
+
+/* =========================
+   POPUP CLOSE BUTTON
+========================= */
+
+.modal-close {
+  position: absolute;
+
+  top: 26px;
+  right: 30px;
+
+  width: 72px;
+  height: 72px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: white;
+
+  color: #111;
+
+  font-size: 31px;
+
+  cursor: pointer;
+
+  z-index: 5;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow:
+    0 3px 12px
+    rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   POPUP IMAGE
+========================= */
+
+.modal-image-area {
+  height: 52vh;
+
+  max-height: 500px;
+  min-height: 300px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d8ccff,
+      #8f61ff
+    );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.modal-image-area img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center 58%;
+
+  display: none;
+}
+
+
+/* =========================
+   POPUP CONTENT
+========================= */
+
+.modal-content {
+  background: white;
+
+  padding: 38px 42px 50px;
+}
+
+.modal-title-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 24px;
+}
+
+.modal-title-row h2 {
+  font-size: 34px;
+
+  line-height: 1.2;
+
+  color: #111827;
+}
+
+.modal-title-row span {
+  font-size: 31px;
+
+  font-weight: 700;
+
+  color: #8b3dff;
+
+  white-space: nowrap;
+}
+
+#modalDescription {
+  margin-top: 36px;
+
+  font-size: 24px;
+
+  line-height: 1.5;
+
+  color: #667085;
+}
+
+
+/* =========================
+   SCROLL TO TOP
+========================= */
+
+.scroll-top {
+  position: fixed;
+
+  right: 28px;
+  bottom: 34px;
+
+  width: 72px;
+  height: 72px;
+
+  border-radius: 50%;
+
+  border: 1px solid #ded3ff;
+
+  background: white;
+
+  color: #8b3dff;
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 28px
+    rgba(0, 0, 0, 0.1);
+
+  z-index: 50;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 700px) {
+
+  .hero {
+    min-height: 390px;
+
+    padding:
+      22px 28px 25px;
+  }
+
+  .restaurant-logo {
+    width: 108px;
+    height: 108px;
+  }
+
+  .restaurant-text h1 {
+    font-size: 31px;
+  }
+
+  .restaurant-text p {
+    font-size: 21px;
+  }
+
+  .menu-controls {
+    padding:
+      34px 30px 24px;
+  }
+
+  .search-box {
+    height: 84px;
+  }
+
+  .section-title {
+    font-size: 35px;
+  }
+
+  /*
+     Still two cards.
+     Image frame remains taller.
+  */
+
+  .card-image-wrap {
+    height: 300px;
+  }
+
+  .card-content h3 {
+    font-size: 27px;
+  }
+
+  .description {
+    font-size: 20px;
+  }
+
+  .price {
+    font-size: 26px;
+  }
+
+}
+
+
+/* =========================
+   PHONE
+========================= */
+
+@media (max-width: 480px) {
+
+  /* COVER */
+
+  .hero {
+    min-height: 320px;
+
+    padding: 20px;
+  }
+
+
+  /* SOCIAL BUTTONS */
+
+  .social-buttons {
+    top: 18px;
+    left: 20px;
+  }
+
+  .social-btn {
+    width: 48px;
+    height: 48px;
+
+    font-size: 20px;
+  }
+
+
+  /* RESTAURANT */
+
+  .restaurant-logo {
+    width: 86px;
+    height: 86px;
+
+    border-radius: 18px;
+  }
+
+  .restaurant-info {
+    gap: 14px;
+  }
+
+  .restaurant-text h1 {
+    font-size: 27px;
+
+    margin-bottom: 7px;
+  }
+
+  .restaurant-text p {
+    font-size: 18px;
+  }
+
+
+  /* SEARCH */
+
+  .menu-controls {
+    padding:
+      26px 16px 20px;
+  }
+
+  .search-box {
+    height: 68px;
+
+    border-radius: 20px;
+
+    padding: 0 20px;
+
+    gap: 14px;
+  }
+
+  .search-box i {
+    font-size: 21px;
+  }
+
+  .search-box input {
+    font-size: 21px;
+  }
+
+
+  /* MENU */
+
+  .menu-section {
+    padding:
+      0 16px 45px;
+  }
+
+  .section-title {
+    font-size: 28px;
+
+    border-radius: 19px;
+
+    padding:
+      27px 24px;
+
+    margin-bottom: 18px;
+  }
+
+
+  /* KEEP TWO CARDS SIDE BY SIDE */
+
+  .menu-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+
+    gap: 12px;
+  }
+
+  .menu-card {
+    border-radius: 20px;
+  }
+
+
+  /* =========================
+     TALLER IMAGE FRAME
+  ========================= */
+
+  .card-image-wrap {
+    margin:
+      12px 12px 0;
+
+    height: 230px;
+
+    border-radius: 16px;
+  }
+
+  .card-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center 60%;
+  }
+
+
+  /* HEART */
+
+  .heart-btn {
+    width: 44px;
+    height: 44px;
+
+    top: 9px;
+    right: 9px;
+  }
+
+  .heart-btn i {
+    font-size: 21px;
+  }
+
+
+  /* CARD TEXT */
+
+  .card-content {
+    padding:
+      18px 16px 22px;
+  }
+
+  .card-content h3 {
+    font-size: 20px;
+  }
+
+  .description {
+    margin-top: 10px;
+
+    font-size: 15px;
+
+    line-height: 1.4;
+  }
+
+  .price {
+    margin-top: 18px;
+
+    font-size: 20px;
+  }
+
+
+  /* =========================
+     MOBILE POPUP
+  ========================= */
+
+  .item-modal {
+    max-height: 90vh;
+
+    border-radius:
+      32px 32px 0 0;
+  }
+
+  .modal-close {
+    top: 14px;
+    right: 14px;
+
+    width: 52px;
+    height: 52px;
+
+    font-size: 23px;
+  }
+
+
+  /* SHORTER POPUP IMAGE */
+
+  .modal-image-area {
+    height: 34vh;
+
+    min-height: 210px;
+
+    max-height: 285px;
+  }
+
+  .modal-image-area img {
+    object-fit: cover;
+
+    object-position: center 58%;
+  }
+
+
+  /* POPUP TEXT */
+
+  .modal-content {
+    padding:
+      24px 20px 34px;
+  }
+
+  .modal-title-row {
+    gap: 12px;
+
+    align-items: center;
+  }
+
+  .modal-title-row h2 {
+    font-size: 24px;
+
+    line-height: 1.2;
+  }
+
+  .modal-title-row span {
+    font-size: 20px;
+  }
+
+  #modalDescription {
+    margin-top: 22px;
+
+    font-size: 17px;
+
+    line-height: 1.45;
+  }
+
+
+  /* UP BUTTON */
+
+  .scroll-top {
+    width: 54px;
+    height: 54px;
+
+    right: 16px;
+    bottom: 22px;
+
+    font-size: 21px;
+  }
+
+}
